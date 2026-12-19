@@ -7,25 +7,25 @@ class Snip < Formula
   uses_from_macos "git"
   on_macos do
     on_arm do
-      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.0/snip-aarch64-apple-darwin.tar.gz"
-      sha256 "72f5f84cfb48cab7eab83c33ec50170b6c5fbc8346bbb233d71d66c0ff4df1f9"
+      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.1/snip-aarch64-apple-darwin.tar.gz"
+      sha256 "b0bb254a5f932e533100f67b0c3c5a4100c6f57c19c73cf339c95df5df65e799"
     end
 
     on_intel do
-      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.0/snip-x86_64-apple-darwin.tar.gz"
-      sha256 "afdf00c7321bc4a97283f7dd04a75bcdef7be2a675844c3830915884e7237717"
+      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.1/snip-x86_64-apple-darwin.tar.gz"
+      sha256 "bd78803cc23a30bf5c685e8e7117ca86210f451d2edb73eac5c68f02850917e1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.0/snip-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dbddcfa8929cdd23e5a85a02f7b95fb4e35a13c807f8482a918ce5bae0dae7c9"
+      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.1/snip-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bd9b6dfa4bed262bbeb65db55c96fbc18f91d09bb85912e3e4367f6f7656d004"
     end
 
     on_intel do
-      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.0/snip-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "69e6c3a8b755ec2012939f77a1483ddfa2fe17e91466c76eadf4b723793dc28a"
+      url "https://github.com/gitkeniwo/snip/releases/download/v0.7.1/snip-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "edf88b664bec1ab1268b9dbef7842b158686b192cd974c423324deb67ce48326"
     end
   end
 
